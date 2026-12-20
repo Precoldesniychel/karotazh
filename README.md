@@ -35,10 +35,3 @@
 | 2. Вайбкодинг | Итеративная генерация кода через LLM |
 | 3. Transformer / LLM | Шаблон научного отчёта (self-attention) |
 | 4. Диффузионные модели | FLUX.1-schnell: εθ, DiT, VAE, flow matching |
-
-## 🛠 Локальный запуск
-
-```bash
-cd karotazh
-python -m http.server 8000
-# открыть http://localhost:8000/public
