@@ -6,7 +6,8 @@
 
 ## 🎮 Играть
 
-**https://karotazh.pages.dev**
+**https://karotazh.pages.dev** (полный функционал)
+**https://sno.mephi.ru/karotazh** (ограниченный функционал)
 
 ## 🧩 Механика
 
